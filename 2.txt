@@ -1,1 +1,2 @@
 this is the message post merge branch update
+new line addded
