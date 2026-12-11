@@ -2,3 +2,4 @@ This is the file for rebase and merge
 this is second commit
 check new
 merge added 
+merge 2nd line
